@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Currículo - Raul Fernandes de Freitas</title>
+  <style>
+    :root {
+      --bg-dark: #0d1117;
+      --bg-light: #ffffff;
+      --text-dark: #c9d1d9;
+      --text-light: #0d1117;
+      --accent: #00ff88; /* Verde claro original */
+      --muted-dark: #8b949e;
+      --muted-light: #6b7280;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: var(--bg-dark);
+      color: var(--text-dark);
+      transition: background-color 0.3s, color 0.3s;
+      padding: 2rem;
+    }
+
+    .light-mode {
+      background-color: var(--bg-light);
+      color: var(--text-light);
+      --accent: #007a43; /* Verde escuro para modo claro */
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      background-color: rgba(255, 255, 255, 0.02);
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(0, 255, 136, 0.2);
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    .light-mode .container {
+       background-color: rgba(0, 0, 0, 0.02);
+       box-shadow: 0 0 20px rgba(0, 122, 67, 0.2);
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      color: var(--accent);
+    }
+
+    header p {
+      color: var(--muted-dark);
+    }
+
+    .light-mode header p {
+        color: var(--muted-light);
+    }
+
+    h2 {
+      color: var(--accent);
+      border-bottom: 1px solid var(--accent);
+      padding-bottom: 0.3rem;
+      margin-top: 2rem;
+    }
+
+    h3 {
+      margin-top: 1rem;
+    }
+
+    ul {
+      list-style: none;
+      padding-left: 1rem;
+    }
+
+    ul li::before {
+      content: "▹";
+      color: var(--accent);
+      margin-right: 0.5rem;
+    }
+
+    .skills span {
+      display: inline-block;
+      background: #161b22;
+      color: var(--accent);
+      padding: 0.4rem 0.8rem;
+      margin: 0.3rem;
+      border-radius: 5px;
+      font-size: 0.9rem;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    /* Ajuste das skills para modo claro */
+    .light-mode .skills span {
+        background: #e6f7f0; /* Fundo verde bem claro */
+        color: var(--accent); /* Texto verde escuro */
+    }
+
+
+    footer {
+      text-align: center;
+      margin-top: 3rem;
+      font-size: 0.9rem;
+      color: var(--muted-dark);
+    }
+
+    .light-mode footer {
+        color: var(--muted-light);
+    }
+
+    .toggle-btn {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      background: var(--accent);
+      color: #000;
+      border: none;
+      padding: 0.5rem 1rem;
+      border-radius: 20px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    .toggle-btn:hover {
+      background: #00cc66;
+    }
+
+    /* Ajuste do botão para modo claro */
+    .light-mode .toggle-btn {
+        background: var(--accent); /* Fundo verde escuro */
+        color: var(--bg-light); /* Texto branco */
+    }
+
+    .light-mode .toggle-btn:hover {
+        background: #005c32; /* Verde mais escuro no hover */
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <button class="toggle-btn" onclick="toggleMode()">🌗 Modo Claro/Escuro</button>
+  <div class="container">
+    <header>
+      <h1>Raul Fernandes de Freitas</h1>
+      <p>Analista de Qualidade de Software | QA Automation | Python | API | Mobile | Web | IA </p>
+    </header>
+
+    <section>
+      <h2>Contato</h2>
+      <p>Email: rauldefreitastech@gmail.com</p>
+      <p>Telefone: +55 32 99802-4307</p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/raulfernandes0013/">www.linkedin.com/in/raulfernandes0013</a></p>
+      <p>Localização: Juiz de Fora/MG - Brasil</p>
+    </section>
+
+    <section>
+      <h2>Resumo Profissional</h2>
+      <p>Profissional de tecnologia focado em Qualidade de Software (QA) e Desenvolvimento Python. Busco aplicar minha experiência em automação de testes, Azure DevOps e análise de dados em posições como Analista de QA (Júnior/Pleno), Desenvolvedor Python Júnior ou Desenvolvedor de Automação, contribuindo para a melhoria contínua e entrega de software de alta performance.</p>
+    </section>
+
+    <section>
+      <h2>Experiência Profissional</h2>
+      <h3>Assistente de Conteúdo — Thomson Reuters Brasil</h3>
+      <p><em>Fev 2024 – Atual</em></p>
+      <ul>
+        <li>Atuação com Processamento de Linguagem Natural Regex, </li>
+        <li>Automação de tarefas utilizando Python e IA com métricas de redução de tempo de desenvolvimento.</li>
+        <li>Extração de relatórios com Web Scraping</li>
+        <li>Construção de Dashboard Power BI</li>
+      </ul>
+
+      <h3>Analista de QA (Estágio) — Thomson Reuters Brasil</h3>
+      <p><em>Fev 2022 – Fev 2024</em></p>
+      <ul>
+        <li>Execução de testes manuais e automatizados</li>
+        <li>Automação de testes</li>
+        <li>Testes de API</li>
+        <li>Análise de BUGs</li>
+        <li>Criação de casos e cenários de teste em equipes de Roadmap e Sustentação</li>
+        <li>Participação em squad ágil</li>
+        <li>Validação de correções de BUGs</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Educação</h2>
+      <h3>Graduação em Engenharia de Software — Faculdade Estácio de Sá</h3>
+      <p><em>2021 – 2025</em></p>
+      <p><em>Conclusão Dezembro 2025</em></p>
+    </section>
+
+    <section class="skills">
+      <h2>Habilidades Técnicas</h2>
+      <span>Python</span>
+      <span>PowerShell</span>
+      <span>Azure DevOps</span>
+      <span>Selenium Webdriver</span>
+      <span>SQL</span>
+      <span>SCRUM</span>
+      <span>Engenharia de Prompts de IA</span>
+      <span>Criação de Agentes de IA</span>
+      <span>DataDog</span>
+      <span>Postman</span>
+    </section>
+
+    <section>
+      <h2>Projetos</h2>
+      <ul>
+        <li><strong>Portfólio</strong>:</li>
+        <br>
+        <ol><strong>PDF_ToolBox:</strong> Ferramenta para manipulação e conversão de documentos pdf.</ol>
+        <ol><strong>TimeSheet Manager:</strong> Ferramenta para marcação de atividades de colaboradores.</ol>
+        <ol><strong>PowerAnt:</strong> Ferramenta específica de manipulação de PDF e arquivos de texto.</ol>
+        <ol><strong>DeeJayMcGuiver:</strong> Automação de download com quebra de captcha por áudio.</ol>
+        <ol></ol>
+        <ol></ol>
+        <ol></ol>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Cursos e Certificações</h2>
+      <ul>
+        <li>Programming Foundations: Software Testing/QA</li>
+        <li>Test Automation Foundations</li>
+        <li>Postman Essential Training</li>
+        <li>Início Rápido em Testes e QA</li>
+        <li>Automação de Testes + Fundamentos e Técnicas do Teste de Software</li>
+        <li>Introdução à Programação com Python</li>
+        <li>Introdução à Ciência de Dados 3.0</li>
+        <li>SQL - Structured Query Language - FGV</li>
+        <li>Desenvolvimento Web com Python e Django</li>
+        <li>The Complete 2025 Software Testing Bootcamp</li>
+        <li>Como criar seus próprios GPTs - LinkedIn Learning</li>
+        <li>Fundamentos da Inteligência Artificial: Aprendizado de Máquina - LinkedIn Learning</li>
+        <li>SQL for testers - LinkedIn Learning</li>
+        <li>Java: Testing with JUnit - LinkedIn Learning</li>
+        <li>Fundamentos de Programação: Design Orientado a Objetos</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Idiomas</h2>
+      <ul>
+        <li>Português – Nativo</li>
+        <li>Inglês – Intermediário/Avançado</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>© 2025 Raul Fernandes de Freitas. Todos os direitos reservados.</p>
+    </footer>
+  </div>
+
+  <script>
+    function toggleMode() {
+      document.body.classList.toggle('light-mode');
+      const isLight = document.body.classList.contains('light-mode');
+      document.querySelector('.toggle-btn').textContent = isLight ? '🌙 Modo Escuro' : '🌗 Modo Claro/Escuro';
+    }
+  </script>
+</body>
+</html>
